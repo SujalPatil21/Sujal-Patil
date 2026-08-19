@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-space-navy text-text-primary font-body antialiased selection:bg-energy-cyan/30;
+    margin: 0;
+    overflow-x: hidden;
+  }
+  
+  @media (pointer: fine) {
+    body {
+      cursor: none;
+    }
+    a, button {
+      cursor: none;
+    }
+  }
+  
+  /* Deep Space Gradient */
+  #root {
+    @apply min-h-screen bg-[#030615];
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-energy-cyan to-energy-violet;
+  }
+}
